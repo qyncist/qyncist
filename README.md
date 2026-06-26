@@ -1,4 +1,4 @@
-the goat
+im duing it
 <!--
 **qyncist/qyncist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
