@@ -1,10 +1,9 @@
 # Kevin Du
 
-Computer vision, machine learning, and sports analytics.
 
 ## About me
 
-I'm S. Kevin Du, a first-year B.S. Data Science student at UC San Diego (started fall 2026). I'm interested in computer vision, machine learning, sports analytics, and markets and options trading. I fence épée.
+I'm Kevin, a B.S. Data Science student at UC San Diego.
 
 ## Featured projects
 
